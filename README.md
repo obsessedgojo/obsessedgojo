@@ -10,7 +10,7 @@
 &ensp;
 
 <div align="center">
-    <img src="https://files.catbox.moe/c57evs.png" width="430">
+    <img src="https://files.catbox.moe/83g42j.png" width="430">
 
 &ensp;
 
