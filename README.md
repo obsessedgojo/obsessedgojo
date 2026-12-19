@@ -1,25 +1,6 @@
-&ensp;
-
-&ensp;
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=obsessedgojo&color=e2e1dd&label=˃͈◡˂͈" width=100" />
-
-</p>
-
-&ensp;
-
 <div align="center">
-    <img src="https://files.catbox.moe/83g42j.png" width="430">
 
-&ensp;
+https://github.com/user-attachments/assets/c930282c-d7ff-456e-b5de-0de10dc3d753
 
-<div align="center">
-    <img src="https://files.catbox.moe/5o3iix.png" width="200">
 
-<div align="center">
-   ㅤㅤdabi  ㅤㅤㅤㅤㅤㅤㅤdessa
 
-</p>
-
-   $${\color{lightgrey}\text{look at them so cute and ugly}}$$
