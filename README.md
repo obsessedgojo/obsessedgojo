@@ -1,6 +1,5 @@
 <div align="center">
+hi guys these are my kinnies
 
-https://github.com/user-attachments/assets/c930282c-d7ff-456e-b5de-0de10dc3d753
-
-
-
+  
+![](https://files.catbox.moe/xd6gcy.png) 
