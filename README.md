@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=obsessedgojo" width="200"
+  <img src="https://komarev.com/ghpvc/?username=obsessedgojo&color=lightgrey&label=cathy's+fans" width="170"
 
 &ensp;
 
